@@ -132,6 +132,7 @@ Base URL(development):http://localhost:8000
 
 "reason":"Low edge_case (4.2)-try these to reinforce pattern
 recognition"
+
 }
 
 "attention_mechanisms":["transformers","embedding"]
