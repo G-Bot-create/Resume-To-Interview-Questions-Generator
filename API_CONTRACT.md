@@ -124,6 +124,20 @@ Base URL(development):http://localhost:8000
 
 "strong_topics":["arrays","regularization"],
 
+"recommended_topics":{
+
+"graphs":{
+
+"related":["trees","dynamic_programming"],
+
+"reason":"Low edge_case (4.2)-try these to reinforce pattern
+recognition"
+}
+
+"attention_mechanisms":["transformers","embedding"]
+
+},
+
 "history":[
 {
 "session_id":"string",
